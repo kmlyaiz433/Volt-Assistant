@@ -15,6 +15,10 @@ Windows için sade, özelleştirilebilir piksel art masaüstü ejderha asistanı
   <img src="tests.png" width="160" alt="Sleep Mode" />
   <img src="testg.png" width="210" alt="Game Mode & Roaming" />
 </p>
+<p align="center">
+  <img src="testset.png" width="280" alt="Volt Asistan Settings Panel" />
+</p>
+
 
 ---
 
